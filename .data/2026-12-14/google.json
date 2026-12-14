@@ -1,0 +1,467 @@
+[
+  {
+    "id": "gg-1797254589783-2-ml8jhp",
+    "platform": "google",
+    "title": "UI/UX设计师就业班 Figma+作品集",
+    "price": 288.67,
+    "originalPrice": 326.2,
+    "commissionRate": 5.3,
+    "salesVolume": 2143,
+    "rating": 4.74,
+    "reviewCount": 6991,
+    "category": "在线课程",
+    "imageUrl": "https://picsum.photos/seed/gg2designcourse/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 64.9,
+    "expectedRevenue": 15.3,
+    "aiCopy": "爆款推荐｜在线课程好物，佣金5.3%，预期收益$15.3",
+    "aiTags": [
+      "google",
+      "在线课程",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+2143销量，转化预期佳",
+    "directionId": "online-courses"
+  },
+  {
+    "id": "gg-1797254589783-24-pom7vg",
+    "platform": "google",
+    "title": "京东E卡500元 自用送礼皆宜 不记名",
+    "price": 94.44,
+    "originalPrice": 115.22,
+    "commissionRate": 5.4,
+    "salesVolume": 6196,
+    "rating": 4.87,
+    "reviewCount": 5589,
+    "category": "点卡充值",
+    "imageUrl": "https://picsum.photos/seed/gg24giftcard/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 64.11,
+    "expectedRevenue": 5.1,
+    "aiCopy": "爆款推荐｜点卡充值好物，佣金5.4%，预期收益$5.1",
+    "aiTags": [
+      "google",
+      "点卡充值",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+6196销量，转化预期佳",
+    "directionId": "points-cards"
+  },
+  {
+    "id": "gg-1797254589783-9-xf0c57",
+    "platform": "google",
+    "title": "Q币充值100个 QQ钱包即时到账",
+    "price": 19.44,
+    "originalPrice": 22.55,
+    "commissionRate": 3.73,
+    "salesVolume": 29045,
+    "rating": 4.6,
+    "reviewCount": 15702,
+    "category": "点卡充值",
+    "imageUrl": "https://picsum.photos/seed/gg9qcoin/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 61.56,
+    "expectedRevenue": 0.73,
+    "aiCopy": "爆款推荐｜点卡充值好物，佣金3.73%，预期收益$0.73",
+    "aiTags": [
+      "google",
+      "点卡充值",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+29045销量，转化预期佳",
+    "directionId": "points-cards"
+  },
+  {
+    "id": "gg-1797254589783-20-zpzqvv",
+    "platform": "google",
+    "title": "Q币充值100个 QQ钱包即时到账",
+    "price": 20,
+    "originalPrice": 23,
+    "commissionRate": 6.05,
+    "salesVolume": 15210,
+    "rating": 4.72,
+    "reviewCount": 36814,
+    "category": "点卡充值",
+    "imageUrl": "https://picsum.photos/seed/gg20qcoin/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 61.19,
+    "expectedRevenue": 1.21,
+    "aiCopy": "爆款推荐｜点卡充值好物，佣金6.05%，预期收益$1.21",
+    "aiTags": [
+      "google",
+      "点卡充值",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+15210销量，转化预期佳",
+    "directionId": "points-cards"
+  },
+  {
+    "id": "gg-1797254589783-21-8rj9ua",
+    "platform": "google",
+    "title": "玻尿酸保湿精华液 烟酰胺提亮 30ml",
+    "price": 31.58,
+    "originalPrice": 36,
+    "commissionRate": 5.19,
+    "salesVolume": 8592,
+    "rating": 4.76,
+    "reviewCount": 8008,
+    "category": "美妆个护",
+    "imageUrl": "https://picsum.photos/seed/gg21serumskincare/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 60.33,
+    "expectedRevenue": 1.64,
+    "aiCopy": "爆款推荐｜美妆个护好物，佣金5.19%，预期收益$1.64",
+    "aiTags": [
+      "google",
+      "美妆个护",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+8592销量，转化预期佳",
+    "directionId": "beauty-care"
+  },
+  {
+    "id": "gg-1797254589783-10-xtey37",
+    "platform": "google",
+    "title": "Q币充值100个 QQ钱包即时到账",
+    "price": 17.36,
+    "originalPrice": 20.66,
+    "commissionRate": 4.76,
+    "salesVolume": 11854,
+    "rating": 4.82,
+    "reviewCount": 11079,
+    "category": "点卡充值",
+    "imageUrl": "https://picsum.photos/seed/gg10qcoin/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 59.84,
+    "expectedRevenue": 0.83,
+    "aiCopy": "爆款推荐｜点卡充值好物，佣金4.76%，预期收益$0.83",
+    "aiTags": [
+      "google",
+      "点卡充值",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+11854销量，转化预期佳",
+    "directionId": "points-cards"
+  },
+  {
+    "id": "gg-1797254589783-0-zr8ljp",
+    "platform": "google",
+    "title": "PPT模板大全10000套 商务汇报教育通用",
+    "price": 11.21,
+    "originalPrice": 13.34,
+    "commissionRate": 3.39,
+    "salesVolume": 20876,
+    "rating": 4.59,
+    "reviewCount": 37224,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg0ppttemplate/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 59.19,
+    "expectedRevenue": 0.38,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金3.39%，预期收益$0.38",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+20876销量，转化预期佳",
+    "directionId": "digital-content"
+  },
+  {
+    "id": "gg-1797254589783-18-zdsokd",
+    "platform": "google",
+    "title": "商用字体合集500款 设计师必备版权无忧",
+    "price": 29.15,
+    "originalPrice": 34.98,
+    "commissionRate": 5.23,
+    "salesVolume": 5687,
+    "rating": 4.84,
+    "reviewCount": 10534,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg18fontdesign/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 59.06,
+    "expectedRevenue": 1.52,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金5.23%，预期收益$1.52",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+5687销量，转化预期佳",
+    "directionId": "digital-content"
+  },
+  {
+    "id": "gg-1797254589783-1-aivn0q",
+    "platform": "google",
+    "title": "坚果零食大礼包 每日坚果 混合装30包",
+    "price": 16.93,
+    "originalPrice": 19.3,
+    "commissionRate": 6.07,
+    "salesVolume": 8432,
+    "rating": 4.73,
+    "reviewCount": 2534,
+    "category": "食品保健",
+    "imageUrl": "https://picsum.photos/seed/gg1mixednutssnack/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 58.75,
+    "expectedRevenue": 1.03,
+    "aiCopy": "爆款推荐｜食品保健好物，佣金6.07%，预期收益$1.03",
+    "aiTags": [
+      "google",
+      "食品保健",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+8432销量，转化预期佳",
+    "directionId": "food-health"
+  },
+  {
+    "id": "gg-1797254589783-13-y6puu9",
+    "platform": "google",
+    "title": "运动跑步鞋男 透气减震 轻量网面",
+    "price": 45.58,
+    "originalPrice": 52.87,
+    "commissionRate": 5.49,
+    "salesVolume": 3302,
+    "rating": 4.59,
+    "reviewCount": 3028,
+    "category": "服饰箱包",
+    "imageUrl": "https://picsum.photos/seed/gg13runningshoes/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 57.63,
+    "expectedRevenue": 2.5,
+    "aiCopy": "爆款推荐｜服饰箱包好物，佣金5.49%，预期收益$2.5",
+    "aiTags": [
+      "google",
+      "服饰箱包",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+3302销量，转化预期佳",
+    "directionId": "sports-fitness"
+  },
+  {
+    "id": "gg-1797254589783-14-sdbk5r",
+    "platform": "google",
+    "title": "氨基酸洁面乳 温和清洁 控油祛痘 100g",
+    "price": 11.12,
+    "originalPrice": 13.01,
+    "commissionRate": 5.96,
+    "salesVolume": 6319,
+    "rating": 4.87,
+    "reviewCount": 10310,
+    "category": "美妆个护",
+    "imageUrl": "https://picsum.photos/seed/gg14facialcleanser/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 57.4,
+    "expectedRevenue": 0.66,
+    "aiCopy": "爆款推荐｜美妆个护好物，佣金5.96%，预期收益$0.66",
+    "aiTags": [
+      "google",
+      "美妆个护",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+6319销量，转化预期佳",
+    "directionId": "beauty-care"
+  },
+  {
+    "id": "gg-1797254589783-11-cu6wfc",
+    "platform": "google",
+    "title": "婴儿纸尿裤超薄透气 S-XL全码 整箱装",
+    "price": 39.8,
+    "originalPrice": 49.75,
+    "commissionRate": 6.13,
+    "salesVolume": 2040,
+    "rating": 4.88,
+    "reviewCount": 11901,
+    "category": "母婴玩具",
+    "imageUrl": "https://picsum.photos/seed/gg11babydiapers/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 57.32,
+    "expectedRevenue": 2.44,
+    "aiCopy": "爆款推荐｜母婴玩具好物，佣金6.13%，预期收益$2.44",
+    "aiTags": [
+      "google",
+      "母婴玩具",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+2040销量，转化预期佳",
+    "directionId": "mother-baby"
+  },
+  {
+    "id": "gg-1797254589783-12-mvdb0z",
+    "platform": "google",
+    "title": "破壁机家用静音 加热多功能辅食料理",
+    "price": 86.63,
+    "originalPrice": 100.49,
+    "commissionRate": 5.03,
+    "salesVolume": 1366,
+    "rating": 4.6,
+    "reviewCount": 3177,
+    "category": "厨房小电",
+    "imageUrl": "https://picsum.photos/seed/gg12blenderkitchen/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.84,
+    "expectedRevenue": 4.36,
+    "aiCopy": "爆款推荐｜厨房小电好物，佣金5.03%，预期收益$4.36",
+    "aiTags": [
+      "google",
+      "厨房小电",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1366销量，转化预期佳",
+    "directionId": "kitchen-appliances"
+  },
+  {
+    "id": "gg-1797254589783-6-vctoea",
+    "platform": "google",
+    "title": "户外露营帐篷全自动 防雨防晒 4-6人",
+    "price": 79.8,
+    "originalPrice": 88.58,
+    "commissionRate": 5.95,
+    "salesVolume": 1011,
+    "rating": 4.62,
+    "reviewCount": 1025,
+    "category": "运动户外",
+    "imageUrl": "https://picsum.photos/seed/gg6campingtent/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": false,
+    "deliveryType": "physical",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.26,
+    "expectedRevenue": 4.75,
+    "aiCopy": "爆款推荐｜运动户外好物，佣金5.95%，预期收益$4.75",
+    "aiTags": [
+      "google",
+      "运动户外",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+1011销量，转化预期佳",
+    "directionId": "outdoor-camping"
+  },
+  {
+    "id": "gg-1797254589783-7-62ds00",
+    "platform": "google",
+    "title": "PPT模板大全10000套 商务汇报教育通用",
+    "price": 14.18,
+    "originalPrice": 15.74,
+    "commissionRate": 3.05,
+    "salesVolume": 7237,
+    "rating": 4.69,
+    "reviewCount": 25017,
+    "category": "数字内容",
+    "imageUrl": "https://picsum.photos/seed/gg7ppttemplate/400/300",
+    "link": "https://shopping.google.com/",
+    "shopName": "Google Shopping",
+    "isVirtual": true,
+    "deliveryType": "digital",
+    "meta": {
+      "source": "mock"
+    },
+    "score": 56.19,
+    "expectedRevenue": 0.43,
+    "aiCopy": "爆款推荐｜数字内容好物，佣金3.05%，预期收益$0.43",
+    "aiTags": [
+      "google",
+      "数字内容",
+      "热销",
+      "精选"
+    ],
+    "reason": "高佣金+7237销量，转化预期佳",
+    "directionId": "digital-content"
+  }
+]
