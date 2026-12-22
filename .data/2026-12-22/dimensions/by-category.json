@@ -1,0 +1,2582 @@
+{
+  "dimension": "category",
+  "groups": [
+    {
+      "key": "在线课程",
+      "count": 4,
+      "avgScore": 91.22,
+      "expectedRevenue": 984,
+      "items": [
+        {
+          "id": "tbk-1797919704804-29-jhfdfs",
+          "platform": "taobao",
+          "title": "UI/UX设计师就业班 Figma+作品集",
+          "price": 1065.18,
+          "originalPrice": 1661.68,
+          "commissionRate": 28.1,
+          "salesVolume": 9306,
+          "rating": 4.77,
+          "reviewCount": 15496,
+          "category": "在线课程",
+          "imageUrl": "https://picsum.photos/seed/tbk29designcourse/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 204,
+          "shopName": "站酷高高手",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 100,
+          "expectedRevenue": 299.32,
+          "aiCopy": "爆款推荐｜在线课程好物，佣金28.1%，预期收益¥299.32",
+          "aiTags": [
+            "taobao",
+            "在线课程",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+9306销量，转化预期佳",
+          "directionId": "online-courses"
+        },
+        {
+          "id": "jd-1797919704807-8-zdi6oi",
+          "platform": "jd",
+          "title": "京东自营 UI/UX设计师就业班 Figma+作品集",
+          "price": 1623.75,
+          "originalPrice": 2338.2,
+          "commissionRate": 25.32,
+          "salesVolume": 5192,
+          "rating": 4.74,
+          "reviewCount": 2165,
+          "category": "在线课程",
+          "imageUrl": "https://picsum.photos/seed/jd8designcourse/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 277,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 99.8,
+          "expectedRevenue": 411.13,
+          "aiCopy": "爆款推荐｜在线课程好物，佣金25.32%，预期收益¥411.13",
+          "aiTags": [
+            "jd",
+            "在线课程",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+5192销量，转化预期佳",
+          "directionId": "online-courses"
+        },
+        {
+          "id": "tbk-1797919704804-6-1175mh",
+          "platform": "taobao",
+          "title": "UI/UX设计师就业班 Figma+作品集",
+          "price": 870.33,
+          "originalPrice": 1331.6,
+          "commissionRate": 29.82,
+          "salesVolume": 7775,
+          "rating": 4.82,
+          "reviewCount": 6301,
+          "category": "在线课程",
+          "imageUrl": "https://picsum.photos/seed/tbk6designcourse/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 349,
+          "shopName": "站酷高高手",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 99.22,
+          "expectedRevenue": 259.53,
+          "aiCopy": "爆款推荐｜在线课程好物，佣金29.82%，预期收益¥259.53",
+          "aiTags": [
+            "taobao",
+            "在线课程",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+7775销量，转化预期佳",
+          "directionId": "online-courses"
+        },
+        {
+          "id": "gg-1797919704810-6-rngphr",
+          "platform": "google",
+          "title": "UI/UX设计师就业班 Figma+作品集",
+          "price": 254.39,
+          "originalPrice": 315.44,
+          "commissionRate": 5.51,
+          "salesVolume": 3178,
+          "rating": 4.74,
+          "reviewCount": 3625,
+          "category": "在线课程",
+          "imageUrl": "https://picsum.photos/seed/gg6designcourse/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 65.84,
+          "expectedRevenue": 14.02,
+          "aiCopy": "爆款推荐｜在线课程好物，佣金5.51%，预期收益$14.02",
+          "aiTags": [
+            "google",
+            "在线课程",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+3178销量，转化预期佳",
+          "directionId": "online-courses"
+        }
+      ]
+    },
+    {
+      "key": "SaaS服务",
+      "count": 12,
+      "avgScore": 85.86,
+      "expectedRevenue": 949,
+      "items": [
+        {
+          "id": "jd-1797919704807-11-ize0l3",
+          "platform": "jd",
+          "title": "京东自营 Figma专业版 年订阅 UI设计协作",
+          "price": 626.4,
+          "originalPrice": 895.75,
+          "commissionRate": 25.38,
+          "salesVolume": 6033,
+          "rating": 4.95,
+          "reviewCount": 3836,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/jd11uidesigntool/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 71,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 95.64,
+          "expectedRevenue": 158.98,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金25.38%，预期收益¥158.98",
+          "aiTags": [
+            "jd",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+6033销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "jd-1797919704807-7-e7jfo8",
+          "platform": "jd",
+          "title": "京东自营 Figma专业版 年订阅 UI设计协作",
+          "price": 691.2,
+          "originalPrice": 884.74,
+          "commissionRate": 21.02,
+          "salesVolume": 4984,
+          "rating": 4.81,
+          "reviewCount": 1229,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/jd7uidesigntool/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 93,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 94.61,
+          "expectedRevenue": 145.29,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金21.02%，预期收益¥145.29",
+          "aiTags": [
+            "jd",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+4984销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "jd-1797919704807-29-9ir5po",
+          "platform": "jd",
+          "title": "京东自营 Figma专业版 年订阅 UI设计协作",
+          "price": 588.6,
+          "originalPrice": 824.04,
+          "commissionRate": 23.27,
+          "salesVolume": 3392,
+          "rating": 4.82,
+          "reviewCount": 4270,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/jd29uidesigntool/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 94,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 93.02,
+          "expectedRevenue": 136.97,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金23.27%，预期收益¥136.97",
+          "aiTags": [
+            "jd",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+3392销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "tbk-1797919704804-13-yp4lrb",
+          "platform": "taobao",
+          "title": "Notion Plus个人版 年订阅 笔记知识库",
+          "price": 259.2,
+          "originalPrice": 427.68,
+          "commissionRate": 27.04,
+          "salesVolume": 3959,
+          "rating": 4.8,
+          "reviewCount": 6695,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/tbk13notessaas/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 78,
+          "shopName": "Notion中国",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 90,
+          "expectedRevenue": 70.09,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金27.04%，预期收益¥70.09",
+          "aiTags": [
+            "taobao",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+3959销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "tbk-1797919704804-20-4fdm9n",
+          "platform": "taobao",
+          "title": "Notion Plus个人版 年订阅 笔记知识库",
+          "price": 233.28,
+          "originalPrice": 403.57,
+          "commissionRate": 39.13,
+          "salesVolume": 2674,
+          "rating": 4.8,
+          "reviewCount": 3757,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/tbk20notessaas/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 72,
+          "shopName": "Notion中国",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 89.4,
+          "expectedRevenue": 91.28,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金39.13%，预期收益¥91.28",
+          "aiTags": [
+            "taobao",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+2674销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "jd-1797919704807-0-lyitos",
+          "platform": "jd",
+          "title": "京东自营 Notion Plus个人版 年订阅 笔记知识库",
+          "price": 285.12,
+          "originalPrice": 359.25,
+          "commissionRate": 27.9,
+          "salesVolume": 5307,
+          "rating": 4.74,
+          "reviewCount": 1938,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/jd0notessaas/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 63,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 88.97,
+          "expectedRevenue": 79.55,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金27.9%，预期收益¥79.55",
+          "aiTags": [
+            "jd",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+5307销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "jd-1797919704807-1-2vnpm4",
+          "platform": "jd",
+          "title": "京东自营 Notion Plus个人版 年订阅 笔记知识库",
+          "price": 348.48,
+          "originalPrice": 519.24,
+          "commissionRate": 31.39,
+          "salesVolume": 5066,
+          "rating": 4.73,
+          "reviewCount": 8767,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/jd1notessaas/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 45,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 86.8,
+          "expectedRevenue": 109.39,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金31.39%，预期收益¥109.39",
+          "aiTags": [
+            "jd",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+5066销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "amz-1797919704801-18-tcjied",
+          "platform": "amazon",
+          "title": "Figma专业版 年订阅 UI设计协作",
+          "price": 99.75,
+          "originalPrice": 135.66,
+          "commissionRate": 20.24,
+          "salesVolume": 5257,
+          "rating": 4.9,
+          "reviewCount": 9417,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/amz18uidesigntool/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 99,
+          "shopName": "Amazon",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 85.18,
+          "expectedRevenue": 20.19,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金20.24%，预期收益$20.19",
+          "aiTags": [
+            "amazon",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+5257销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "jd-1797919704807-26-il8evy",
+          "platform": "jd",
+          "title": "京东自营 Notion Plus个人版 年订阅 笔记知识库",
+          "price": 311.04,
+          "originalPrice": 426.12,
+          "commissionRate": 33.9,
+          "salesVolume": 4038,
+          "rating": 4.73,
+          "reviewCount": 9620,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/jd26notessaas/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 35,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 83.83,
+          "expectedRevenue": 105.44,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金33.9%，预期收益¥105.44",
+          "aiTags": [
+            "jd",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+4038销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "amz-1797919704801-29-h5yk2b",
+          "platform": "amazon",
+          "title": "Notion Plus个人版 年订阅 笔记知识库",
+          "price": 55.6,
+          "originalPrice": 71.17,
+          "commissionRate": 24.68,
+          "salesVolume": 7203,
+          "rating": 4.75,
+          "reviewCount": 3410,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/amz29notessaas/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 80,
+          "shopName": "Amazon",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 83.63,
+          "expectedRevenue": 13.72,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金24.68%，预期收益$13.72",
+          "aiTags": [
+            "amazon",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+7203销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "amz-1797919704801-12-aonh3x",
+          "platform": "amazon",
+          "title": "Figma专业版 年订阅 UI设计协作",
+          "price": 69,
+          "originalPrice": 93.15,
+          "commissionRate": 20.66,
+          "salesVolume": 1376,
+          "rating": 4.84,
+          "reviewCount": 9440,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/amz12uidesigntool/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 75,
+          "shopName": "Amazon",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 78.51,
+          "expectedRevenue": 14.26,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金20.66%，预期收益$14.26",
+          "aiTags": [
+            "amazon",
+            "SaaS服务",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+1376销量，转化预期佳",
+          "directionId": "saas-services"
+        },
+        {
+          "id": "gg-1797919704810-14-c7oss2",
+          "platform": "google",
+          "title": "Figma专业版 年订阅 UI设计协作",
+          "price": 93.75,
+          "originalPrice": 115.31,
+          "commissionRate": 4.1,
+          "salesVolume": 2809,
+          "rating": 4.98,
+          "reviewCount": 3211,
+          "category": "SaaS服务",
+          "imageUrl": "https://picsum.photos/seed/gg14uidesigntool/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 60.71,
+          "expectedRevenue": 3.84,
+          "aiCopy": "爆款推荐｜SaaS服务好物，佣金4.1%，预期收益$3.84",
+          "aiTags": [
+            "google",
+            "SaaS服务",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+2809销量，转化预期佳",
+          "directionId": "saas-services"
+        }
+      ]
+    },
+    {
+      "key": "运动户外",
+      "count": 12,
+      "avgScore": 78.6,
+      "expectedRevenue": 501.85,
+      "items": [
+        {
+          "id": "tbk-1797919704804-26-0fry22",
+          "platform": "taobao",
+          "title": "户外露营帐篷全自动 防雨防晒 4-6人",
+          "price": 315.21,
+          "originalPrice": 557.92,
+          "commissionRate": 23.5,
+          "salesVolume": 3067,
+          "rating": 4.57,
+          "reviewCount": 2146,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/tbk26campingtent/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 106,
+          "shopName": "山野露营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 88.25,
+          "expectedRevenue": 74.07,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金23.5%，预期收益¥74.07",
+          "aiTags": [
+            "taobao",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+3067销量，转化预期佳",
+          "directionId": "outdoor-camping"
+        },
+        {
+          "id": "jd-1797919704807-3-07z9yp",
+          "platform": "jd",
+          "title": "京东自营 户外露营帐篷全自动 防雨防晒 4-6人",
+          "price": 442.89,
+          "originalPrice": 651.05,
+          "commissionRate": 24.74,
+          "salesVolume": 1383,
+          "rating": 4.68,
+          "reviewCount": 704,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/jd3campingtent/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 105,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 88.05,
+          "expectedRevenue": 109.57,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金24.74%，预期收益¥109.57",
+          "aiTags": [
+            "jd",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+1383销量，转化预期佳",
+          "directionId": "outdoor-camping"
+        },
+        {
+          "id": "tbk-1797919704804-25-oxp3r5",
+          "platform": "taobao",
+          "title": "可调节哑铃一对 家用健身 男女通用",
+          "price": 230.51,
+          "originalPrice": 354.99,
+          "commissionRate": 25.25,
+          "salesVolume": 3453,
+          "rating": 4.61,
+          "reviewCount": 2757,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/tbk25dumbbellset/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 80,
+          "shopName": "力量训练专营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 87.62,
+          "expectedRevenue": 58.2,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金25.25%，预期收益¥58.2",
+          "aiTags": [
+            "taobao",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+3453销量，转化预期佳",
+          "directionId": "sports-fitness"
+        },
+        {
+          "id": "jd-1797919704807-22-fxsdkf",
+          "platform": "jd",
+          "title": "京东自营 户外露营帐篷全自动 防雨防晒 4-6人",
+          "price": 482.79,
+          "originalPrice": 622.8,
+          "commissionRate": 19.55,
+          "salesVolume": 758,
+          "rating": 4.61,
+          "reviewCount": 1208,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/jd22campingtent/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 101,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 84.85,
+          "expectedRevenue": 94.39,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金19.55%，预期收益¥94.39",
+          "aiTags": [
+            "jd",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+758销量，转化预期佳",
+          "directionId": "outdoor-camping"
+        },
+        {
+          "id": "jd-1797919704807-19-s1tl4j",
+          "platform": "jd",
+          "title": "京东自营 可调节哑铃一对 家用健身 男女通用",
+          "price": 259,
+          "originalPrice": 388.5,
+          "commissionRate": 19.32,
+          "salesVolume": 2512,
+          "rating": 4.63,
+          "reviewCount": 5641,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/jd19dumbbellset/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 54,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 81.65,
+          "expectedRevenue": 50.04,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金19.32%，预期收益¥50.04",
+          "aiTags": [
+            "jd",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+2512销量，转化预期佳",
+          "directionId": "sports-fitness"
+        },
+        {
+          "id": "tbk-1797919704804-34-4yiz78",
+          "platform": "taobao",
+          "title": "可调节哑铃一对 家用健身 男女通用",
+          "price": 238.28,
+          "originalPrice": 364.57,
+          "commissionRate": 22.2,
+          "salesVolume": 1688,
+          "rating": 4.65,
+          "reviewCount": 5470,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/tbk34dumbbellset/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 58,
+          "shopName": "力量训练专营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 81.45,
+          "expectedRevenue": 52.9,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金22.2%，预期收益¥52.9",
+          "aiTags": [
+            "taobao",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+1688销量，转化预期佳",
+          "directionId": "sports-fitness"
+        },
+        {
+          "id": "tbk-1797919704804-24-qgr30h",
+          "platform": "taobao",
+          "title": "可调节哑铃一对 家用健身 男女通用",
+          "price": 183.89,
+          "originalPrice": 296.06,
+          "commissionRate": 15.84,
+          "salesVolume": 2961,
+          "rating": 4.79,
+          "reviewCount": 2637,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/tbk24dumbbellset/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 46,
+          "shopName": "力量训练专营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 78.67,
+          "expectedRevenue": 29.13,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金15.84%，预期收益¥29.13",
+          "aiTags": [
+            "taobao",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+2961销量，转化预期佳",
+          "directionId": "sports-fitness"
+        },
+        {
+          "id": "amz-1797919704801-11-26hjsc",
+          "platform": "amazon",
+          "title": "户外露营帐篷全自动 防雨防晒 4-6人",
+          "price": 64.84,
+          "originalPrice": 75.86,
+          "commissionRate": 18.99,
+          "salesVolume": 1321,
+          "rating": 4.59,
+          "reviewCount": 2909,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/amz11campingtent/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 78,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 76.41,
+          "expectedRevenue": 12.31,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金18.99%，预期收益$12.31",
+          "aiTags": [
+            "amazon",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+1321销量，转化预期佳",
+          "directionId": "outdoor-camping"
+        },
+        {
+          "id": "amz-1797919704801-4-pesmxd",
+          "platform": "amazon",
+          "title": "户外露营帐篷全自动 防雨防晒 4-6人",
+          "price": 54.31,
+          "originalPrice": 65.72,
+          "commissionRate": 14.01,
+          "salesVolume": 2645,
+          "rating": 4.42,
+          "reviewCount": 2671,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/amz4campingtent/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 119,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 75.7,
+          "expectedRevenue": 7.61,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金14.01%，预期收益$7.61",
+          "aiTags": [
+            "amazon",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+2645销量，转化预期佳",
+          "directionId": "outdoor-camping"
+        },
+        {
+          "id": "amz-1797919704801-28-80tlin",
+          "platform": "amazon",
+          "title": "可调节哑铃一对 家用健身 男女通用",
+          "price": 31.66,
+          "originalPrice": 40.52,
+          "commissionRate": 15.4,
+          "salesVolume": 3328,
+          "rating": 4.76,
+          "reviewCount": 3566,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/amz28dumbbellset/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 57,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 72.61,
+          "expectedRevenue": 4.88,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金15.4%，预期收益$4.88",
+          "aiTags": [
+            "amazon",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+3328销量，转化预期佳",
+          "directionId": "sports-fitness"
+        },
+        {
+          "id": "amz-1797919704801-8-nsl1wh",
+          "platform": "amazon",
+          "title": "户外露营帐篷全自动 防雨防晒 4-6人",
+          "price": 65.39,
+          "originalPrice": 76.51,
+          "commissionRate": 12.02,
+          "salesVolume": 761,
+          "rating": 4.61,
+          "reviewCount": 2222,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/amz8campingtent/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 69,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 71.27,
+          "expectedRevenue": 7.86,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金12.02%，预期收益$7.86",
+          "aiTags": [
+            "amazon",
+            "运动户外",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+761销量，转化预期佳",
+          "directionId": "outdoor-camping"
+        },
+        {
+          "id": "gg-1797919704810-7-qm9tn8",
+          "platform": "google",
+          "title": "瑜伽垫加厚防滑 TPE环保 初学者健身",
+          "price": 15.47,
+          "originalPrice": 19.49,
+          "commissionRate": 5.73,
+          "salesVolume": 4328,
+          "rating": 4.85,
+          "reviewCount": 10863,
+          "category": "运动户外",
+          "imageUrl": "https://picsum.photos/seed/gg7yogamat/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 56.66,
+          "expectedRevenue": 0.89,
+          "aiCopy": "爆款推荐｜运动户外好物，佣金5.73%，预期收益$0.89",
+          "aiTags": [
+            "google",
+            "运动户外",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+4328销量，转化预期佳",
+          "directionId": "sports-fitness"
+        }
+      ]
+    },
+    {
+      "key": "数字内容",
+      "count": 12,
+      "avgScore": 71.9,
+      "expectedRevenue": 335.24,
+      "items": [
+        {
+          "id": "tbk-1797919704804-37-22fc5z",
+          "platform": "taobao",
+          "title": "4K视频素材包200GB 短视频剪辑商用授权",
+          "price": 197.34,
+          "originalPrice": 309.82,
+          "commissionRate": 45.04,
+          "salesVolume": 4484,
+          "rating": 4.8,
+          "reviewCount": 6907,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/tbk37videofootage/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 49,
+          "shopName": "视频素材库",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 86.46,
+          "expectedRevenue": 88.88,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金45.04%，预期收益¥88.88",
+          "aiTags": [
+            "taobao",
+            "数字内容",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+4484销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "tbk-1797919704804-17-72z94m",
+          "platform": "taobao",
+          "title": "Kindle电子书畅销榜合集 1000本精装",
+          "price": 105.93,
+          "originalPrice": 163.13,
+          "commissionRate": 48.8,
+          "salesVolume": 11728,
+          "rating": 4.71,
+          "reviewCount": 8056,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/tbk17ebook/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 25,
+          "shopName": "Kindle官方店",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 81.76,
+          "expectedRevenue": 51.69,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金48.8%，预期收益¥51.69",
+          "aiTags": [
+            "taobao",
+            "数字内容",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+11728销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "tbk-1797919704804-32-z1jh75",
+          "platform": "taobao",
+          "title": "商用字体合集500款 设计师必备版权无忧",
+          "price": 151.05,
+          "originalPrice": 232.62,
+          "commissionRate": 42.45,
+          "salesVolume": 3404,
+          "rating": 4.89,
+          "reviewCount": 8809,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/tbk32fontdesign/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 34,
+          "shopName": "字体设计专营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 81.27,
+          "expectedRevenue": 64.12,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金42.45%，预期收益¥64.12",
+          "aiTags": [
+            "taobao",
+            "数字内容",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+3404销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "jd-1797919704807-30-xq60xb",
+          "platform": "jd",
+          "title": "京东自营 Kindle电子书畅销榜合集 1000本精装",
+          "price": 100.98,
+          "originalPrice": 124.21,
+          "commissionRate": 32.47,
+          "salesVolume": 12120,
+          "rating": 4.62,
+          "reviewCount": 14047,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/jd30ebook/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 27,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 79.51,
+          "expectedRevenue": 32.79,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金32.47%，预期收益¥32.79",
+          "aiTags": [
+            "jd",
+            "数字内容",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+12120销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "tbk-1797919704804-39-nl9tcm",
+          "platform": "taobao",
+          "title": "Kindle电子书畅销榜合集 1000本精装",
+          "price": 105.93,
+          "originalPrice": 152.54,
+          "commissionRate": 51.59,
+          "salesVolume": 5759,
+          "rating": 4.79,
+          "reviewCount": 24683,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/tbk39ebook/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 19,
+          "shopName": "Kindle官方店",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 78.78,
+          "expectedRevenue": 54.65,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金51.59%，预期收益¥54.65",
+          "aiTags": [
+            "taobao",
+            "数字内容",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+5759销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "amz-1797919704801-22-79smby",
+          "platform": "amazon",
+          "title": "4K视频素材包200GB 短视频剪辑商用授权",
+          "price": 47.76,
+          "originalPrice": 59.22,
+          "commissionRate": 37.12,
+          "salesVolume": 5397,
+          "rating": 4.88,
+          "reviewCount": 2417,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/amz22videofootage/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 34,
+          "shopName": "Amazon",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 76.33,
+          "expectedRevenue": 17.73,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金37.12%，预期收益$17.73",
+          "aiTags": [
+            "amazon",
+            "数字内容",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+5397销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "amz-1797919704801-3-f02hgx",
+          "platform": "amazon",
+          "title": "商用字体合集500款 设计师必备版权无忧",
+          "price": 26.5,
+          "originalPrice": 30.74,
+          "commissionRate": 41.06,
+          "salesVolume": 9622,
+          "rating": 4.65,
+          "reviewCount": 6910,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/amz3fontdesign/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 20,
+          "shopName": "Amazon",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 72.01,
+          "expectedRevenue": 10.88,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金41.06%，预期收益$10.88",
+          "aiTags": [
+            "amazon",
+            "数字内容",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+9622销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "amz-1797919704801-21-41k0u7",
+          "platform": "amazon",
+          "title": "Kindle电子书畅销榜合集 1000本精装",
+          "price": 18.84,
+          "originalPrice": 25.25,
+          "commissionRate": 42.09,
+          "salesVolume": 9236,
+          "rating": 4.84,
+          "reviewCount": 14712,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/amz21ebook/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 21,
+          "shopName": "Amazon",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 71.53,
+          "expectedRevenue": 7.93,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金42.09%，预期收益$7.93",
+          "aiTags": [
+            "amazon",
+            "数字内容",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+9236销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "gg-1797919704810-8-t62t40",
+          "platform": "google",
+          "title": "4K视频素材包200GB 短视频剪辑商用授权",
+          "price": 58.97,
+          "originalPrice": 66.05,
+          "commissionRate": 5.05,
+          "salesVolume": 4201,
+          "rating": 4.83,
+          "reviewCount": 3842,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/gg8videofootage/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 60.34,
+          "expectedRevenue": 2.98,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金5.05%，预期收益$2.98",
+          "aiTags": [
+            "google",
+            "数字内容",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+4201销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "gg-1797919704810-16-nwv36m",
+          "platform": "google",
+          "title": "Kindle电子书畅销榜合集 1000本精装",
+          "price": 17.05,
+          "originalPrice": 19.27,
+          "commissionRate": 6.24,
+          "salesVolume": 10064,
+          "rating": 4.65,
+          "reviewCount": 8264,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/gg16ebook/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 59.04,
+          "expectedRevenue": 1.06,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金6.24%，预期收益$1.06",
+          "aiTags": [
+            "google",
+            "数字内容",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+10064销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "gg-1797919704810-9-6m4ja1",
+          "platform": "google",
+          "title": "Kindle电子书畅销榜合集 1000本精装",
+          "price": 16.36,
+          "originalPrice": 18.32,
+          "commissionRate": 3.09,
+          "salesVolume": 8552,
+          "rating": 4.89,
+          "reviewCount": 17348,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/gg9ebook/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 58.05,
+          "expectedRevenue": 0.51,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金3.09%，预期收益$0.51",
+          "aiTags": [
+            "google",
+            "数字内容",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+8552销量，转化预期佳",
+          "directionId": "digital-content"
+        },
+        {
+          "id": "gg-1797919704810-20-dn5i4u",
+          "platform": "google",
+          "title": "4K视频素材包200GB 短视频剪辑商用授权",
+          "price": 52.74,
+          "originalPrice": 64.34,
+          "commissionRate": 3.83,
+          "salesVolume": 3205,
+          "rating": 4.78,
+          "reviewCount": 5859,
+          "category": "数字内容",
+          "imageUrl": "https://picsum.photos/seed/gg20videofootage/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 57.71,
+          "expectedRevenue": 2.02,
+          "aiCopy": "爆款推荐｜数字内容好物，佣金3.83%，预期收益$2.02",
+          "aiTags": [
+            "google",
+            "数字内容",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+3205销量，转化预期佳",
+          "directionId": "digital-content"
+        }
+      ]
+    },
+    {
+      "key": "数码电子",
+      "count": 7,
+      "avgScore": 80.92,
+      "expectedRevenue": 276.22,
+      "items": [
+        {
+          "id": "tbk-1797919704804-21-kad3kx",
+          "platform": "taobao",
+          "title": "智能手表运动健康监测 心率血氧 GPS 长续航",
+          "price": 289.17,
+          "originalPrice": 514.72,
+          "commissionRate": 18.66,
+          "salesVolume": 3611,
+          "rating": 4.6,
+          "reviewCount": 2395,
+          "category": "数码电子",
+          "imageUrl": "https://picsum.photos/seed/tbk21smartwatch/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 81,
+          "shopName": "智能穿戴旗舰店",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 87.34,
+          "expectedRevenue": 53.96,
+          "aiCopy": "爆款推荐｜数码电子好物，佣金18.66%，预期收益¥53.96",
+          "aiTags": [
+            "taobao",
+            "数码电子",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+3611销量，转化预期佳",
+          "directionId": "digital-electronics"
+        },
+        {
+          "id": "tbk-1797919704804-12-3gfcgi",
+          "platform": "taobao",
+          "title": "智能手表运动健康监测 心率血氧 GPS 长续航",
+          "price": 422.28,
+          "originalPrice": 722.1,
+          "commissionRate": 17.28,
+          "salesVolume": 2856,
+          "rating": 4.7,
+          "reviewCount": 5344,
+          "category": "数码电子",
+          "imageUrl": "https://picsum.photos/seed/tbk12smartwatch/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 59,
+          "shopName": "智能穿戴旗舰店",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 85.38,
+          "expectedRevenue": 72.97,
+          "aiCopy": "爆款推荐｜数码电子好物，佣金17.28%，预期收益¥72.97",
+          "aiTags": [
+            "taobao",
+            "数码电子",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+2856销量，转化预期佳",
+          "directionId": "digital-electronics"
+        },
+        {
+          "id": "tbk-1797919704804-3-gf3631",
+          "platform": "taobao",
+          "title": "智能手表运动健康监测 心率血氧 GPS 长续航",
+          "price": 293.76,
+          "originalPrice": 411.26,
+          "commissionRate": 16.06,
+          "salesVolume": 1657,
+          "rating": 4.42,
+          "reviewCount": 3088,
+          "category": "数码电子",
+          "imageUrl": "https://picsum.photos/seed/tbk3smartwatch/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 88,
+          "shopName": "智能穿戴旗舰店",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 83.05,
+          "expectedRevenue": 47.18,
+          "aiCopy": "爆款推荐｜数码电子好物，佣金16.06%，预期收益¥47.18",
+          "aiTags": [
+            "taobao",
+            "数码电子",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+1657销量，转化预期佳",
+          "directionId": "digital-electronics"
+        },
+        {
+          "id": "tbk-1797919704804-15-vxewje",
+          "platform": "taobao",
+          "title": "机械键盘客制化 热插拔 RGB 三模无线",
+          "price": 412.34,
+          "originalPrice": 725.72,
+          "commissionRate": 11.1,
+          "salesVolume": 1354,
+          "rating": 4.55,
+          "reviewCount": 2670,
+          "category": "数码电子",
+          "imageUrl": "https://picsum.photos/seed/tbk15mechanicalkeyboard/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 60,
+          "shopName": "极客外设店",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 79.85,
+          "expectedRevenue": 45.77,
+          "aiCopy": "爆款推荐｜数码电子好物，佣金11.1%，预期收益¥45.77",
+          "aiTags": [
+            "taobao",
+            "数码电子",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+1354销量，转化预期佳",
+          "directionId": "digital-electronics"
+        },
+        {
+          "id": "jd-1797919704807-10-kyr5tx",
+          "platform": "jd",
+          "title": "京东自营 便携式移动电源 20000mAh PD快充 数显",
+          "price": 149.64,
+          "originalPrice": 200.52,
+          "commissionRate": 28.2,
+          "salesVolume": 7939,
+          "rating": 4.89,
+          "reviewCount": 7239,
+          "category": "数码电子",
+          "imageUrl": "https://picsum.photos/seed/jd10powerbank/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 22,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 79.67,
+          "expectedRevenue": 42.2,
+          "aiCopy": "爆款推荐｜数码电子好物，佣金28.2%，预期收益¥42.2",
+          "aiTags": [
+            "jd",
+            "数码电子",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+7939销量，转化预期佳",
+          "directionId": "digital-electronics"
+        },
+        {
+          "id": "amz-1797919704801-5-5vxpej",
+          "platform": "amazon",
+          "title": "智能手表运动健康监测 心率血氧 GPS 长续航",
+          "price": 66.3,
+          "originalPrice": 89.51,
+          "commissionRate": 12.38,
+          "salesVolume": 2702,
+          "rating": 4.7,
+          "reviewCount": 4769,
+          "category": "数码电子",
+          "imageUrl": "https://picsum.photos/seed/amz5smartwatch/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 90,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 77.53,
+          "expectedRevenue": 8.21,
+          "aiCopy": "爆款推荐｜数码电子好物，佣金12.38%，预期收益$8.21",
+          "aiTags": [
+            "amazon",
+            "数码电子",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+2702销量，转化预期佳",
+          "directionId": "digital-electronics"
+        },
+        {
+          "id": "amz-1797919704801-20-rl1uop",
+          "platform": "amazon",
+          "title": "无线降噪蓝牙耳机 头戴式 Hi-Res 高保真音质",
+          "price": 37.38,
+          "originalPrice": 47.85,
+          "commissionRate": 15.87,
+          "salesVolume": 4917,
+          "rating": 4.76,
+          "reviewCount": 4604,
+          "category": "数码电子",
+          "imageUrl": "https://picsum.photos/seed/amz20wirelessheadphones/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 51,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 73.62,
+          "expectedRevenue": 5.93,
+          "aiCopy": "爆款推荐｜数码电子好物，佣金15.87%，预期收益$5.93",
+          "aiTags": [
+            "amazon",
+            "数码电子",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+4917销量，转化预期佳",
+          "directionId": "digital-electronics"
+        }
+      ]
+    },
+    {
+      "key": "母婴玩具",
+      "count": 5,
+      "avgScore": 83.9,
+      "expectedRevenue": 251.62,
+      "items": [
+        {
+          "id": "jd-1797919704807-23-0lub2w",
+          "platform": "jd",
+          "title": "京东自营 儿童学习桌椅可升降 防近视矫姿",
+          "price": 1015.87,
+          "originalPrice": 1239.36,
+          "commissionRate": 12.61,
+          "salesVolume": 1146,
+          "rating": 4.54,
+          "reviewCount": 1824,
+          "category": "母婴玩具",
+          "imageUrl": "https://picsum.photos/seed/jd23kidsstudydesk/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 174,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 87.51,
+          "expectedRevenue": 128.1,
+          "aiCopy": "爆款推荐｜母婴玩具好物，佣金12.61%，预期收益¥128.1",
+          "aiTags": [
+            "jd",
+            "母婴玩具",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+1146销量，转化预期佳",
+          "directionId": "mother-baby"
+        },
+        {
+          "id": "jd-1797919704807-20-2fve7y",
+          "platform": "jd",
+          "title": "京东自营 婴儿纸尿裤超薄透气 S-XL全码 整箱装",
+          "price": 218.9,
+          "originalPrice": 302.08,
+          "commissionRate": 19.6,
+          "salesVolume": 9284,
+          "rating": 4.79,
+          "reviewCount": 10559,
+          "category": "母婴玩具",
+          "imageUrl": "https://picsum.photos/seed/jd20babydiapers/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 58,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 87,
+          "expectedRevenue": 42.9,
+          "aiCopy": "爆款推荐｜母婴玩具好物，佣金19.6%，预期收益¥42.9",
+          "aiTags": [
+            "jd",
+            "母婴玩具",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+9284销量，转化预期佳",
+          "directionId": "mother-baby"
+        },
+        {
+          "id": "tbk-1797919704804-31-5bjwyp",
+          "platform": "taobao",
+          "title": "婴儿纸尿裤超薄透气 S-XL全码 整箱装",
+          "price": 189.05,
+          "originalPrice": 319.49,
+          "commissionRate": 18.5,
+          "salesVolume": 7377,
+          "rating": 4.81,
+          "reviewCount": 11354,
+          "category": "母婴玩具",
+          "imageUrl": "https://picsum.photos/seed/tbk31babydiapers/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 51,
+          "shopName": "母婴官方店",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 83.86,
+          "expectedRevenue": 34.97,
+          "aiCopy": "爆款推荐｜母婴玩具好物，佣金18.5%，预期收益¥34.97",
+          "aiTags": [
+            "taobao",
+            "母婴玩具",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+7377销量，转化预期佳",
+          "directionId": "mother-baby"
+        },
+        {
+          "id": "tbk-1797919704804-19-3hwjda",
+          "platform": "taobao",
+          "title": "婴儿纸尿裤超薄透气 S-XL全码 整箱装",
+          "price": 165.17,
+          "originalPrice": 222.98,
+          "commissionRate": 25.15,
+          "salesVolume": 3167,
+          "rating": 4.82,
+          "reviewCount": 13715,
+          "category": "母婴玩具",
+          "imageUrl": "https://picsum.photos/seed/tbk19babydiapers/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 59,
+          "shopName": "母婴官方店",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 83.45,
+          "expectedRevenue": 41.54,
+          "aiCopy": "爆款推荐｜母婴玩具好物，佣金25.15%，预期收益¥41.54",
+          "aiTags": [
+            "taobao",
+            "母婴玩具",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+3167销量，转化预期佳",
+          "directionId": "mother-baby"
+        },
+        {
+          "id": "amz-1797919704801-24-1y1d2v",
+          "platform": "amazon",
+          "title": "婴儿纸尿裤超薄透气 S-XL全码 整箱装",
+          "price": 32.34,
+          "originalPrice": 39.13,
+          "commissionRate": 12.71,
+          "salesVolume": 6224,
+          "rating": 4.81,
+          "reviewCount": 7034,
+          "category": "母婴玩具",
+          "imageUrl": "https://picsum.photos/seed/amz24babydiapers/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 74,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 77.7,
+          "expectedRevenue": 4.11,
+          "aiCopy": "爆款推荐｜母婴玩具好物，佣金12.71%，预期收益$4.11",
+          "aiTags": [
+            "amazon",
+            "母婴玩具",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+6224销量，转化预期佳",
+          "directionId": "mother-baby"
+        }
+      ]
+    },
+    {
+      "key": "服饰箱包",
+      "count": 5,
+      "avgScore": 79.67,
+      "expectedRevenue": 208.16,
+      "items": [
+        {
+          "id": "tbk-1797919704804-2-k12y8y",
+          "platform": "taobao",
+          "title": "运动跑步鞋男 透气减震 轻量网面",
+          "price": 223.27,
+          "originalPrice": 337.14,
+          "commissionRate": 24.45,
+          "salesVolume": 6785,
+          "rating": 4.55,
+          "reviewCount": 11927,
+          "category": "服饰箱包",
+          "imageUrl": "https://picsum.photos/seed/tbk2runningshoes/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 73,
+          "shopName": "运动鞋靴",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 88.94,
+          "expectedRevenue": 54.59,
+          "aiCopy": "爆款推荐｜服饰箱包好物，佣金24.45%，预期收益¥54.59",
+          "aiTags": [
+            "taobao",
+            "服饰箱包",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+6785销量，转化预期佳",
+          "directionId": "sports-fitness"
+        },
+        {
+          "id": "jd-1797919704807-5-0bqt7a",
+          "platform": "jd",
+          "title": "京东自营 运动跑步鞋男 透气减震 轻量网面",
+          "price": 298.59,
+          "originalPrice": 397.12,
+          "commissionRate": 19,
+          "salesVolume": 5616,
+          "rating": 4.58,
+          "reviewCount": 3273,
+          "category": "服饰箱包",
+          "imageUrl": "https://picsum.photos/seed/jd5runningshoes/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 60,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 86.03,
+          "expectedRevenue": 56.73,
+          "aiCopy": "爆款推荐｜服饰箱包好物，佣金19%，预期收益¥56.73",
+          "aiTags": [
+            "jd",
+            "服饰箱包",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+5616销量，转化预期佳",
+          "directionId": "sports-fitness"
+        },
+        {
+          "id": "jd-1797919704807-9-834abt",
+          "platform": "jd",
+          "title": "京东自营 运动跑步鞋男 透气减震 轻量网面",
+          "price": 338.94,
+          "originalPrice": 413.51,
+          "commissionRate": 12.92,
+          "salesVolume": 2363,
+          "rating": 4.59,
+          "reviewCount": 11707,
+          "category": "服饰箱包",
+          "imageUrl": "https://picsum.photos/seed/jd9runningshoes/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 62,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 82.15,
+          "expectedRevenue": 43.79,
+          "aiCopy": "爆款推荐｜服饰箱包好物，佣金12.92%，预期收益¥43.79",
+          "aiTags": [
+            "jd",
+            "服饰箱包",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+2363销量，转化预期佳",
+          "directionId": "sports-fitness"
+        },
+        {
+          "id": "tbk-1797919704804-18-twz851",
+          "platform": "taobao",
+          "title": "运动跑步鞋男 透气减震 轻量网面",
+          "price": 212.51,
+          "originalPrice": 363.39,
+          "commissionRate": 23.11,
+          "salesVolume": 5120,
+          "rating": 4.61,
+          "reviewCount": 8577,
+          "category": "服饰箱包",
+          "imageUrl": "https://picsum.photos/seed/tbk18runningshoes/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 43,
+          "shopName": "运动鞋靴",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 81.72,
+          "expectedRevenue": 49.11,
+          "aiCopy": "爆款推荐｜服饰箱包好物，佣金23.11%，预期收益¥49.11",
+          "aiTags": [
+            "taobao",
+            "服饰箱包",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+5120销量，转化预期佳",
+          "directionId": "sports-fitness"
+        },
+        {
+          "id": "gg-1797919704810-17-qzhkz9",
+          "platform": "google",
+          "title": "运动跑步鞋男 透气减震 轻量网面",
+          "price": 58.66,
+          "originalPrice": 73.32,
+          "commissionRate": 6.72,
+          "salesVolume": 3337,
+          "rating": 4.6,
+          "reviewCount": 4068,
+          "category": "服饰箱包",
+          "imageUrl": "https://picsum.photos/seed/gg17runningshoes/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 59.51,
+          "expectedRevenue": 3.94,
+          "aiCopy": "爆款推荐｜服饰箱包好物，佣金6.72%，预期收益$3.94",
+          "aiTags": [
+            "google",
+            "服饰箱包",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+3337销量，转化预期佳",
+          "directionId": "sports-fitness"
+        }
+      ]
+    },
+    {
+      "key": "软件工具",
+      "count": 3,
+      "avgScore": 84.28,
+      "expectedRevenue": 196.52,
+      "items": [
+        {
+          "id": "tbk-1797919704804-33-2sllkr",
+          "platform": "taobao",
+          "title": "福昕PDF编辑器高级版 永久授权 商务办公",
+          "price": 355.11,
+          "originalPrice": 632.1,
+          "commissionRate": 25.7,
+          "salesVolume": 6198,
+          "rating": 4.56,
+          "reviewCount": 4450,
+          "category": "软件工具",
+          "imageUrl": "https://picsum.photos/seed/tbk33pdfeditor/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 117,
+          "shopName": "福昕软件旗舰店",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 91.72,
+          "expectedRevenue": 91.26,
+          "aiCopy": "爆款推荐｜软件工具好物，佣金25.7%，预期收益¥91.26",
+          "aiTags": [
+            "taobao",
+            "软件工具",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+6198销量，转化预期佳",
+          "directionId": "software-tools"
+        },
+        {
+          "id": "jd-1797919704807-14-os5qng",
+          "platform": "jd",
+          "title": "京东自营 福昕PDF编辑器高级版 永久授权 商务办公",
+          "price": 418.95,
+          "originalPrice": 624.24,
+          "commissionRate": 23.81,
+          "salesVolume": 5415,
+          "rating": 4.61,
+          "reviewCount": 3722,
+          "category": "软件工具",
+          "imageUrl": "https://picsum.photos/seed/jd14pdfeditor/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 70,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 90.96,
+          "expectedRevenue": 99.75,
+          "aiCopy": "爆款推荐｜软件工具好物，佣金23.81%，预期收益¥99.75",
+          "aiTags": [
+            "jd",
+            "软件工具",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+5415销量，转化预期佳",
+          "directionId": "software-tools"
+        },
+        {
+          "id": "amz-1797919704800-0-q1yxp2",
+          "platform": "amazon",
+          "title": "XMind思维导图Pro 季卡 头脑风暴利器",
+          "price": 13.23,
+          "originalPrice": 15.21,
+          "commissionRate": 41.68,
+          "salesVolume": 10931,
+          "rating": 4.7,
+          "reviewCount": 10386,
+          "category": "软件工具",
+          "imageUrl": "https://picsum.photos/seed/amz0mindmapsoftware/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 23,
+          "shopName": "Amazon",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 70.17,
+          "expectedRevenue": 5.51,
+          "aiCopy": "爆款推荐｜软件工具好物，佣金41.68%，预期收益$5.51",
+          "aiTags": [
+            "amazon",
+            "软件工具",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+10931销量，转化预期佳",
+          "directionId": "software-tools"
+        }
+      ]
+    },
+    {
+      "key": "点卡充值",
+      "count": 6,
+      "avgScore": 74.05,
+      "expectedRevenue": 181.93,
+      "items": [
+        {
+          "id": "tbk-1797919704804-27-x5y79b",
+          "platform": "taobao",
+          "title": "京东E卡500元 自用送礼皆宜 不记名",
+          "price": 450,
+          "originalPrice": 774,
+          "commissionRate": 12.7,
+          "salesVolume": 23248,
+          "rating": 4.8,
+          "reviewCount": 21599,
+          "category": "点卡充值",
+          "imageUrl": "https://picsum.photos/seed/tbk27giftcard/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 32,
+          "shopName": "京东E卡官方",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 86.51,
+          "expectedRevenue": 57.15,
+          "aiCopy": "爆款推荐｜点卡充值好物，佣金12.7%，预期收益¥57.15",
+          "aiTags": [
+            "taobao",
+            "点卡充值",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+23248销量，转化预期佳",
+          "directionId": "points-cards"
+        },
+        {
+          "id": "jd-1797919704807-28-wtarbv",
+          "platform": "jd",
+          "title": "京东自营 京东E卡500元 自用送礼皆宜 不记名",
+          "price": 555,
+          "originalPrice": 782.55,
+          "commissionRate": 13.09,
+          "salesVolume": 15151,
+          "rating": 4.99,
+          "reviewCount": 32759,
+          "category": "点卡充值",
+          "imageUrl": "https://picsum.photos/seed/jd28giftcard/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 21,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 85,
+          "expectedRevenue": 72.65,
+          "aiCopy": "爆款推荐｜点卡充值好物，佣金13.09%，预期收益¥72.65",
+          "aiTags": [
+            "jd",
+            "点卡充值",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+15151销量，转化预期佳",
+          "directionId": "points-cards"
+        },
+        {
+          "id": "tbk-1797919704804-8-zd69it",
+          "platform": "taobao",
+          "title": "京东E卡500元 自用送礼皆宜 不记名",
+          "price": 325,
+          "originalPrice": 455,
+          "commissionRate": 15.26,
+          "salesVolume": 16765,
+          "rating": 4.82,
+          "reviewCount": 31631,
+          "category": "点卡充值",
+          "imageUrl": "https://picsum.photos/seed/tbk8giftcard/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 16,
+          "shopName": "京东E卡官方",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 81.55,
+          "expectedRevenue": 49.6,
+          "aiCopy": "爆款推荐｜点卡充值好物，佣金15.26%，预期收益¥49.6",
+          "aiTags": [
+            "taobao",
+            "点卡充值",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+16765销量，转化预期佳",
+          "directionId": "points-cards"
+        },
+        {
+          "id": "gg-1797919704810-12-liydyz",
+          "platform": "google",
+          "title": "全国三网话费充值100元 即时到账",
+          "price": 19.03,
+          "originalPrice": 22.65,
+          "commissionRate": 6.73,
+          "salesVolume": 88112,
+          "rating": 4.99,
+          "reviewCount": 161069,
+          "category": "点卡充值",
+          "imageUrl": "https://picsum.photos/seed/gg12phonerecharge/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 68.81,
+          "expectedRevenue": 1.28,
+          "aiCopy": "爆款推荐｜点卡充值好物，佣金6.73%，预期收益$1.28",
+          "aiTags": [
+            "google",
+            "点卡充值",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+88112销量，转化预期佳",
+          "directionId": "points-cards"
+        },
+        {
+          "id": "gg-1797919704810-22-sc73xf",
+          "platform": "google",
+          "title": "全国三网话费充值100元 即时到账",
+          "price": 22.08,
+          "originalPrice": 26.28,
+          "commissionRate": 4.31,
+          "salesVolume": 16217,
+          "rating": 4.84,
+          "reviewCount": 174249,
+          "category": "点卡充值",
+          "imageUrl": "https://picsum.photos/seed/gg22phonerecharge/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 61.36,
+          "expectedRevenue": 0.95,
+          "aiCopy": "爆款推荐｜点卡充值好物，佣金4.31%，预期收益$0.95",
+          "aiTags": [
+            "google",
+            "点卡充值",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+16217销量，转化预期佳",
+          "directionId": "points-cards"
+        },
+        {
+          "id": "gg-1797919704810-0-xg1fku",
+          "platform": "google",
+          "title": "中国移动流量包 30GB月包 全国通用",
+          "price": 5.58,
+          "originalPrice": 6.7,
+          "commissionRate": 5.37,
+          "salesVolume": 33665,
+          "rating": 4.7,
+          "reviewCount": 22981,
+          "category": "点卡充值",
+          "imageUrl": "https://picsum.photos/seed/gg0dataplan/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 61.08,
+          "expectedRevenue": 0.3,
+          "aiCopy": "爆款推荐｜点卡充值好物，佣金5.37%，预期收益$0.3",
+          "aiTags": [
+            "google",
+            "点卡充值",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+33665销量，转化预期佳",
+          "directionId": "points-cards"
+        }
+      ]
+    },
+    {
+      "key": "美妆个护",
+      "count": 6,
+      "avgScore": 69.31,
+      "expectedRevenue": 79.26,
+      "items": [
+        {
+          "id": "jd-1797919704807-21-540ydd",
+          "platform": "jd",
+          "title": "京东自营 玻尿酸保湿精华液 烟酰胺提亮 30ml",
+          "price": 144.69,
+          "originalPrice": 176.52,
+          "commissionRate": 39.86,
+          "salesVolume": 11847,
+          "rating": 4.83,
+          "reviewCount": 23596,
+          "category": "美妆个护",
+          "imageUrl": "https://picsum.photos/seed/jd21serumskincare/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 43,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 86.56,
+          "expectedRevenue": 57.67,
+          "aiCopy": "爆款推荐｜美妆个护好物，佣金39.86%，预期收益¥57.67",
+          "aiTags": [
+            "jd",
+            "美妆个护",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+11847销量，转化预期佳",
+          "directionId": "beauty-care"
+        },
+        {
+          "id": "amz-1797919704801-9-1j2zqz",
+          "platform": "amazon",
+          "title": "电动牙刷声波震动 USB充电 五档模式",
+          "price": 24.9,
+          "originalPrice": 31.13,
+          "commissionRate": 26.64,
+          "salesVolume": 6715,
+          "rating": 4.54,
+          "reviewCount": 10100,
+          "category": "美妆个护",
+          "imageUrl": "https://picsum.photos/seed/amz9electrictoothbrush/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 40,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 71.91,
+          "expectedRevenue": 6.63,
+          "aiCopy": "爆款推荐｜美妆个护好物，佣金26.64%，预期收益$6.63",
+          "aiTags": [
+            "amazon",
+            "美妆个护",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+6715销量，转化预期佳",
+          "directionId": "beauty-care"
+        },
+        {
+          "id": "amz-1797919704801-26-w79cao",
+          "platform": "amazon",
+          "title": "玻尿酸保湿精华液 烟酰胺提亮 30ml",
+          "price": 24.29,
+          "originalPrice": 28.66,
+          "commissionRate": 31.43,
+          "salesVolume": 7589,
+          "rating": 4.88,
+          "reviewCount": 17541,
+          "category": "美妆个护",
+          "imageUrl": "https://picsum.photos/seed/amz26serumskincare/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 21,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 70.87,
+          "expectedRevenue": 7.63,
+          "aiCopy": "爆款推荐｜美妆个护好物，佣金31.43%，预期收益$7.63",
+          "aiTags": [
+            "amazon",
+            "美妆个护",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+7589销量，转化预期佳",
+          "directionId": "beauty-care"
+        },
+        {
+          "id": "amz-1797919704801-14-ica9oc",
+          "platform": "amazon",
+          "title": "玻尿酸保湿精华液 烟酰胺提亮 30ml",
+          "price": 24.73,
+          "originalPrice": 30.67,
+          "commissionRate": 24.27,
+          "salesVolume": 7420,
+          "rating": 4.86,
+          "reviewCount": 19955,
+          "category": "美妆个护",
+          "imageUrl": "https://picsum.photos/seed/amz14serumskincare/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 27,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 70.8,
+          "expectedRevenue": 6,
+          "aiCopy": "爆款推荐｜美妆个护好物，佣金24.27%，预期收益$6",
+          "aiTags": [
+            "amazon",
+            "美妆个护",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+7420销量，转化预期佳",
+          "directionId": "beauty-care"
+        },
+        {
+          "id": "gg-1797919704810-3-bxvbak",
+          "platform": "google",
+          "title": "氨基酸洁面乳 温和清洁 控油祛痘 100g",
+          "price": 13.7,
+          "originalPrice": 17.67,
+          "commissionRate": 4.13,
+          "salesVolume": 10624,
+          "rating": 4.76,
+          "reviewCount": 3853,
+          "category": "美妆个护",
+          "imageUrl": "https://picsum.photos/seed/gg3facialcleanser/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 58.36,
+          "expectedRevenue": 0.57,
+          "aiCopy": "爆款推荐｜美妆个护好物，佣金4.13%，预期收益$0.57",
+          "aiTags": [
+            "google",
+            "美妆个护",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+10624销量，转化预期佳",
+          "directionId": "beauty-care"
+        },
+        {
+          "id": "gg-1797919704810-24-7ijgqn",
+          "platform": "google",
+          "title": "氨基酸洁面乳 温和清洁 控油祛痘 100g",
+          "price": 14.38,
+          "originalPrice": 18.41,
+          "commissionRate": 5.28,
+          "salesVolume": 7074,
+          "rating": 4.72,
+          "reviewCount": 4903,
+          "category": "美妆个护",
+          "imageUrl": "https://picsum.photos/seed/gg24facialcleanser/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 57.34,
+          "expectedRevenue": 0.76,
+          "aiCopy": "爆款推荐｜美妆个护好物，佣金5.28%，预期收益$0.76",
+          "aiTags": [
+            "google",
+            "美妆个护",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+7074销量，转化预期佳",
+          "directionId": "beauty-care"
+        }
+      ]
+    },
+    {
+      "key": "会员点卡",
+      "count": 2,
+      "avgScore": 84.05,
+      "expectedRevenue": 66.44,
+      "items": [
+        {
+          "id": "jd-1797919704807-13-tmclt3",
+          "platform": "jd",
+          "title": "京东自营 淘宝88VIP年卡 优酷+虾米+饿了么",
+          "price": 101.2,
+          "originalPrice": 150.79,
+          "commissionRate": 32.74,
+          "salesVolume": 59679,
+          "rating": 4.83,
+          "reviewCount": 54899,
+          "category": "会员点卡",
+          "imageUrl": "https://picsum.photos/seed/jd13vipmembership/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 23,
+          "shopName": "京东自营",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 85.35,
+          "expectedRevenue": 33.13,
+          "aiCopy": "爆款推荐｜会员点卡好物，佣金32.74%，预期收益¥33.13",
+          "aiTags": [
+            "jd",
+            "会员点卡",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+59679销量，转化预期佳",
+          "directionId": "membership-cards"
+        },
+        {
+          "id": "tbk-1797919704804-38-bg9xvw",
+          "platform": "taobao",
+          "title": "淘宝88VIP年卡 优酷+虾米+饿了么",
+          "price": 80.08,
+          "originalPrice": 137.74,
+          "commissionRate": 41.59,
+          "salesVolume": 40655,
+          "rating": 4.77,
+          "reviewCount": 107236,
+          "category": "会员点卡",
+          "imageUrl": "https://picsum.photos/seed/tbk38vipmembership/400/300",
+          "link": "https://pub.alimama.com/",
+          "couponAmount": 18,
+          "shopName": "天猫会员官方",
+          "isVirtual": true,
+          "deliveryType": "digital",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 82.75,
+          "expectedRevenue": 33.31,
+          "aiCopy": "爆款推荐｜会员点卡好物，佣金41.59%，预期收益¥33.31",
+          "aiTags": [
+            "taobao",
+            "会员点卡",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+40655销量，转化预期佳",
+          "directionId": "membership-cards"
+        }
+      ]
+    },
+    {
+      "key": "厨房小电",
+      "count": 4,
+      "avgScore": 71.02,
+      "expectedRevenue": 62.48,
+      "items": [
+        {
+          "id": "jd-1797919704807-27-nl0er2",
+          "platform": "jd",
+          "title": "京东自营 空气炸锅家用无油 5.5L大容量 智能预设菜单",
+          "price": 332.29,
+          "originalPrice": 455.24,
+          "commissionRate": 14.03,
+          "salesVolume": 7007,
+          "rating": 4.66,
+          "reviewCount": 2317,
+          "category": "厨房小电",
+          "imageUrl": "https://picsum.photos/seed/jd27airfryer/400/300",
+          "link": "https://union.jd.com/",
+          "couponAmount": 91,
+          "shopName": "京东自营",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 89.2,
+          "expectedRevenue": 46.62,
+          "aiCopy": "爆款推荐｜厨房小电好物，佣金14.03%，预期收益¥46.62",
+          "aiTags": [
+            "jd",
+            "厨房小电",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+7007销量，转化预期佳",
+          "directionId": "kitchen-appliances"
+        },
+        {
+          "id": "amz-1797919704801-2-9o5lhl",
+          "platform": "amazon",
+          "title": "破壁机家用静音 加热多功能辅食料理",
+          "price": 65.84,
+          "originalPrice": 78.35,
+          "commissionRate": 14.2,
+          "salesVolume": 2741,
+          "rating": 4.55,
+          "reviewCount": 881,
+          "category": "厨房小电",
+          "imageUrl": "https://picsum.photos/seed/amz2blenderkitchen/400/300",
+          "link": "https://www.amazon.com/",
+          "couponAmount": 149,
+          "shopName": "Amazon",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 77.43,
+          "expectedRevenue": 9.35,
+          "aiCopy": "爆款推荐｜厨房小电好物，佣金14.2%，预期收益$9.35",
+          "aiTags": [
+            "amazon",
+            "厨房小电",
+            "有券",
+            "精选"
+          ],
+          "reason": "高佣金+2741销量，转化预期佳",
+          "directionId": "kitchen-appliances"
+        },
+        {
+          "id": "gg-1797919704810-1-bt0od7",
+          "platform": "google",
+          "title": "空气炸锅家用无油 5.5L大容量 智能预设菜单",
+          "price": 57.58,
+          "originalPrice": 73.13,
+          "commissionRate": 5.41,
+          "salesVolume": 3948,
+          "rating": 4.89,
+          "reviewCount": 6973,
+          "category": "厨房小电",
+          "imageUrl": "https://picsum.photos/seed/gg1airfryer/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 60.6,
+          "expectedRevenue": 3.12,
+          "aiCopy": "爆款推荐｜厨房小电好物，佣金5.41%，预期收益$3.12",
+          "aiTags": [
+            "google",
+            "厨房小电",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+3948销量，转化预期佳",
+          "directionId": "kitchen-appliances"
+        },
+        {
+          "id": "gg-1797919704810-19-9jsxv0",
+          "platform": "google",
+          "title": "空气炸锅家用无油 5.5L大容量 智能预设菜单",
+          "price": 60.77,
+          "originalPrice": 76.57,
+          "commissionRate": 5.58,
+          "salesVolume": 1748,
+          "rating": 4.64,
+          "reviewCount": 1816,
+          "category": "厨房小电",
+          "imageUrl": "https://picsum.photos/seed/gg19airfryer/400/300",
+          "link": "https://shopping.google.com/",
+          "shopName": "Google Shopping",
+          "isVirtual": false,
+          "deliveryType": "physical",
+          "meta": {
+            "source": "mock"
+          },
+          "score": 56.85,
+          "expectedRevenue": 3.39,
+          "aiCopy": "爆款推荐｜厨房小电好物，佣金5.58%，预期收益$3.39",
+          "aiTags": [
+            "google",
+            "厨房小电",
+            "热销",
+            "精选"
+          ],
+          "reason": "高佣金+1748销量，转化预期佳",
+          "directionId": "kitchen-appliances"
+        }
+      ]
+    }
+  ]
+}
